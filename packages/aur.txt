@@ -32,6 +32,9 @@ ttf-meslo-nerd-font-powerlevel10k
 # --- clipboard manager (i3)
 greenclip
 
+# --- screen recording (X11)
+simplescreenrecorder            # hotkey Super+Ctrl+R; Super+R is i3 resize
+
 # Removed and why:
 #   skypeforlinux-stable-bin  Microsoft retired consumer Skype 2025-05-05
 #   slack-desktop             no longer used
