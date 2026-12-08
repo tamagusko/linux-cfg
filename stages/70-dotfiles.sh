@@ -57,6 +57,18 @@ else
     ok "wrote $HOME/.zshrc"
 fi
 
+# Powerlevel10k prompt config, the output of `p10k configure`. Symlinked rather
+# than copied so a later re-run of the wizard writes into the repo; without it
+# a fresh install starts the wizard on the first shell.
+p10k_src="$REPO_DIR/dotfiles/zsh/p10k.zsh"
+if [[ -L "$HOME/.p10k.zsh" && "$(readlink -f "$HOME/.p10k.zsh")" == "$p10k_src" ]]; then
+    ok "$HOME/.p10k.zsh already linked"
+else
+    [[ -L "$HOME/.p10k.zsh" ]] || backup_file "$HOME/.p10k.zsh"
+    run ln -sfn "$p10k_src" "$HOME/.p10k.zsh"
+    ok "linked $HOME/.p10k.zsh -> dotfiles/zsh/p10k.zsh"
+fi
+
 # Default shell. chsh prompts for a password, so it gets a tty.
 current_shell="$(getent passwd "$USER" | cut -d: -f7)"
 zsh_path="$(command -v zsh)"

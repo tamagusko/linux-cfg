@@ -18,12 +18,15 @@ texstudio
 
 # --- research
 zotero
+rstudio-desktop-bin
+learnharness-bin                # agent harness for teaching and practice
 
 # --- browser
 microsoft-edge-stable-bin
 
 # --- communication
-teams
+teams-for-linux                 # unofficial client; Microsoft retired the
+                                # Linux `teams` package and it left the AUR
 zoom
 
 # --- fonts
@@ -39,7 +42,8 @@ simplescreenrecorder            # hotkey Super+Ctrl+R; Super+R is i3 resize
 #   skypeforlinux-stable-bin  Microsoft retired consumer Skype 2025-05-05
 #   slack-desktop             no longer used
 #   python39                  Python 3.9 EOL 2025-10-31; uv manages versions
-#   timeshift-bin             superseded by btrfs + snapper (stage 90)
+#   timeshift-bin             replaced by `timeshift` from extra (pacman.txt)
+#   teams                     gone from the AUR; teams-for-linux above
 
 # --- optional: Brazilian Portuguese spellcheck.
 # Not in the official repos (checked 2026-08-18), so it lives here where a

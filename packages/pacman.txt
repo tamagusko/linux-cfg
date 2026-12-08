@@ -41,12 +41,23 @@ blueman
 # --- documents & reading
 zathura
 zathura-pdf-mupdf
+libreoffice-fresh
+calibre
+xournalpp
 hunspell
 hunspell-en_us
 
 # --- editors
 vim
 micro
+
+# --- git & data tooling
+github-cli
+git-lfs
+duckdb
+
+# --- local LLMs (NVIDIA build; stage 40 enables ollama.service)
+ollama-cuda
 
 # --- python: interpreter only. Project environments come from uv (stage 40).
 # Deliberately no python-pip / python-setuptools: Arch marks the system
@@ -77,8 +88,14 @@ gnome-keyring
 
 # --- security & maintenance
 firewalld
+# Off-disk snapshots only; scripts/setup-timeshift.sh explains why it is not
+# a second btrfs snapshotter next to snapper.
+timeshift
 reflector
 pacman-contrib
+
+# --- network: VPN (IPsec / strongSwan) for NetworkManager
+networkmanager-strongswan
 
 # --- misc
 translate-shell

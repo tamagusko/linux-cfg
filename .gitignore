@@ -58,3 +58,7 @@ __pycache__/
 dotfiles/micro/buffers/
 dotfiles/micro/backups/
 dotfiles/micro/plug/
+
+# Dashboard state: the dashboard app's local name list (student names). Personal
+# data, written into the linked dotfiles/dashboard/ directory; never public.
+dotfiles/dashboard/names.txt

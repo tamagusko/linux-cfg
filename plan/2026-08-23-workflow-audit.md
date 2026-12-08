@@ -33,9 +33,8 @@ contradicts a rule you wrote; two security findings are still open from April.
    the separate gate is the point.
 4. Course: classes 1-2 taught; 3-6 gated awaiting YOUR approval; 7 partial
    (session-limit interrupt 2026-08-21); 8-14 briefed. Class 3 is due 24/08.
-5. Security, still open: `papers/.mcp.json` with a literal GEMINI_API_KEY,
-   tracked since 2026-04-09; student grades + `emails_alunos.md` tracked in
-   `classes` (incl. copies under `_trash_2025/`).
+5. Security, still open: two findings in private repositories. Details are
+   kept out of this public repo.
 
 ## Ranked recommendations
 

@@ -42,7 +42,12 @@ pac pandoc-cli
 # (pandoc-eqnos / pandoc-fignos / pandoc-tablenos), which are two competing
 # cross-reference systems doing the same job with incompatible syntax. Upstream
 # xnos development has been dormant for years. Pick one; this picks crossref.
-aur pandoc-crossref-bin
+#
+# From extra, not the AUR. pandoc-crossref-bin depends on pandoc-bin, which
+# conflicts with pandoc-cli installed just above; paru cannot resolve that under
+# --noconfirm, so the -bin package failed on every install (2026-08-19 log).
+# extra's pandoc-crossref is built against the same haskell-pandoc as pandoc-cli.
+pac pandoc-crossref
 
 # Quarto, for the .qmd side of the writing workflow.
 aur quarto-cli-bin

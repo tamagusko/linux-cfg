@@ -55,6 +55,15 @@ else
     fi
 fi
 
+# -------------------------------------------------------------------- ollama
+#
+# ollama-cuda comes from packages/pacman.txt. The unit listens on 127.0.0.1
+# only (OLLAMA_HOST default), so enabling it exposes nothing to the LAN.
+if have ollama; then
+    info "enabling ollama service"
+    run sudo systemctl enable --now ollama.service
+fi
+
 # ----------------------------------------------------------------------- git
 #
 # Only settings that are safe to assert. Deliberately not setting user.name or
